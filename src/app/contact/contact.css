@@ -1,0 +1,40 @@
+ 
+ .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ }
+  .container .cont{
+    margin-block: 40px;
+  }
+ .line{
+   margin-bottom: 10px;
+   margin-left: 30px;
+}
+.line i{
+    position: relative;
+   top: 10px;
+   
+    font-size: 15px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+
+}
+form input{
+    margin-bottom: 40px;
+}
+.form-control:focus{
+    box-shadow: none ;
+   
+}
+button{
+    background-color: rgba(35, 197, 148, 1);
+    position: relative;
+    right: 250px;
+    bottom: 50px;
+}

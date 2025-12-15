@@ -1,0 +1,33 @@
+.contain{
+     background-color: rgba(35, 197, 148, 1);
+    height: 90vh;
+    overflow: hidden;
+    color: white;
+}
+.contain .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    top: 260px;
+    
+}
+.contain .container .item .cont-1{
+    margin-right: 20px;
+    width: 500px;
+}
+.contain .container .item .cont-2{
+   
+      width: 500px;
+}
+.line{
+      margin-bottom: 10px;
+   margin-left: 30px;
+}
+.line i{
+     position: relative;
+   top: 10px;
+   
+    font-size: 15px;
+}
